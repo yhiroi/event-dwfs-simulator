@@ -1,0 +1,30 @@
+{
+  "optics": {
+    "oversample": 4,
+    "padding": 2,
+    "fov_m": 0.00288,
+    "distance_m": 0.00515,
+    "wavelength_m": 6.25e-07,
+    "spectral_sigma_m": 8e-09,
+    "source_sigma_rad": 0.0005,
+    "modes": 4,
+    "aperture_radius_m": 0.00235,
+    "aperture_edge_m": 0.00012,
+    "scatter_fwhm_deg": 0.5,
+    "correlation_m": 4.5e-05,
+    "phase_terms": 96
+  },
+  "sensor": {
+    "threshold_on": 0.15,
+    "threshold_off": 0.15,
+    "threshold_std": 0.015,
+    "tau_s": 0.0005,
+    "refractory_s": 0.0001,
+    "log_noise_std": 0.002,
+    "noise_tau_s": 0.001,
+    "background_rate_hz": 0.1,
+    "background_intensity": 0.05,
+    "max_events_per_s": 20000000.0,
+    "readout_bin_s": 0.001
+  }
+}

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: If you use this simulator, please cite the associated AECV 2026 paper.
+title: Event-DWFS Simulator
+authors:
+  - family-names: Hiroi
+    given-names: Yuichi
+  - family-names: Itoh
+    given-names: Yuta
+preferred-citation:
+  type: conference-paper
+  title: "Towards Event-Based Ocular Refraction Tracking: An Accommodation-Informed Simulation Framework and Evaluation"
+  authors:
+    - family-names: Hiroi
+      given-names: Yuichi
+    - family-names: Itoh
+      given-names: Yuta
+  collection-title: ACCV 2026 Workshop on Advances in Event-based Computer Vision (AECV)
+  year: 2026
